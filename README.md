@@ -11,7 +11,7 @@ width="100%">](https://techforpalestine.org/learn-more)
 
 <div align="center">
 
-[![Apps](https://img.shields.io/badge/Awesome_Apps-293-brightgreen?style=for-the-badge)](https://github.com/Ero-gamer/AAA)
+[![Apps](https://img.shields.io/badge/Awesome_Apps-294-brightgreen?style=for-the-badge)](https://github.com/Ero-gamer/AAA)
 [![FOSS](https://img.shields.io/badge/100%25-FOSS-blue?style=for-the-badge)](https://github.com/Ero-gamer/AAA)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-orange?style=for-the-badge&logo=github)](https://github.com/Ero-gamer/AAA)
 
@@ -34,7 +34,7 @@ A curated list of **THE BEST FOSS apps** according to [us](https://github.com/Er
 - [x] Ad-free
 - [x] Actively maintained or a polished finished product
 
-**AWESOME** apps counter: **293** 🎉
+**AWESOME** apps counter: **294** 🎉
 
 ---
 
@@ -300,6 +300,17 @@ UQAN5OUU7YjxFPEPP0-LC62lWL_CF_LqgVhz9qjbvzLhb74F
 - [ ] F-Droid
 - [x] [GitHub](https://github.com/skydoves/chatgpt-android)
 - [ ] Official page
+
+### yoio
+
+<img alt="yoioIcon" height="64" src="https://raw.githubusercontent.com/bitchballout/yoio-bot/main/fastlane/metadata/android/en-US/images/icon.png">
+
+> Brazilian rule-based chatbot that learns from conversation, with no AI model or LLM (YIO-3 engine)
+
+- [ ] Google Play
+- [ ] F-Droid
+- [x] [GitHub](https://github.com/bitchballout/yoio-bot)
+- [x] [Official page](https://yoio.is-a.bot)
 
 </details>
 
